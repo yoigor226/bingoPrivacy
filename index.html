@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bingo - Conditions d'utilisation & Politique de confidentialité</title>
+<style>
+  :root {
+    --orange: #FF8C00;
+    --dark: #1A1A2E;
+    --gray: #64748B;
+    --gray-l: #F1F5F9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    color: var(--dark);
+    line-height: 1.6;
+    background: #fff;
+  }
+  header {
+    background: var(--dark);
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 6px 0; font-size: 24px; }
+  header p { margin: 0; color: rgba(255,255,255,0.6); font-size: 13px; }
+
+  nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    background: #fff;
+    border-bottom: 2px solid var(--gray-l);
+    z-index: 10;
+  }
+  nav button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    background: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--gray);
+    border-bottom: 3px solid transparent;
+  }
+  nav button.active {
+    color: var(--orange);
+    border-bottom: 3px solid var(--orange);
+  }
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+  }
+  .doc { display: none; }
+  .doc.active { display: block; }
+
+  .intro {
+    background: #FFF7ED;
+    border-left: 4px solid var(--orange);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+    font-size: 14px;
+  }
+  .version {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  section { margin-bottom: 28px; }
+  h2 {
+    font-size: 17px;
+    color: var(--dark);
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+  }
+  .doc.privacy h2 { color: var(--dark); }
+  .doc.terms h2 { color: var(--orange); border-bottom-color: #FED7AA; }
+
+  p { font-size: 14px; color: var(--gray); margin: 0 0 10px 0; }
+  ul { margin: 0 0 10px 0; padding-left: 20px; }
+  li { font-size: 14px; color: var(--gray); margin-bottom: 6px; }
+
+  .table {
+    background: var(--gray-l);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+  }
+  .row { margin-bottom: 8px; font-size: 13px; }
+  .row:last-child { margin-bottom: 0; }
+  .row b { color: var(--dark); }
+
+  footer {
+    text-align: center;
+    border-top: 1px solid #E2E8F0;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 12px;
+    color: var(--gray);
+  }
+  a { color: var(--orange); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Bingo</h1>
+  <p>Conditions d'utilisation et Politique de confidentialité</p>
+</header>
+
+<nav>
+  <button id="btn-terms" class="active" onclick="showDoc('terms')">Conditions d'utilisation</button>
+  <button id="btn-privacy" onclick="showDoc('privacy')">Politique de confidentialité</button>
+</nav>
+
+<main>
+
+  <!-- ============ CONDITIONS D'UTILISATION ============ -->
+  <div id="terms" class="doc terms active">
+    <div class="version">Version 1.1 — Juillet 2026</div>
+    <div class="intro">
+      Bienvenue sur Bingo, la plateforme de commerce en ligne et de mise en relation pour la livraison à domicile au Burkina Faso. En utilisant notre application, vous acceptez les présentes conditions d'utilisation. Veuillez les lire attentivement.
+    </div>
+
+    <section>
+      <h2>1. Présentation de Bingo</h2>
+      <p>Bingo est une plateforme numérique de mise en relation entre acheteurs, vendeurs et livreurs au Burkina Faso. Bingo n'est ni une banque, ni un établissement de paiement, ni un prestataire de services financiers au sens de la réglementation applicable : l'application se limite à mettre en relation les utilisateurs et à faciliter, via des partenaires de paiement agréés et indépendants, l'exécution des transactions liées aux commandes et aux livraisons.</p>
+      <ul>
+        <li>Aux clients de commander des produits auprès de boutiques locales</li>
+        <li>Aux vendeurs de créer et gérer leur boutique en ligne</li>
+        <li>Aux livreurs d'accepter et d'effectuer des livraisons pour le compte de clients Bingo, avec transfert automatique de leur rémunération vers leur compte Mobile Money</li>
+        <li>D'être livrés à domicile dans les délais convenus</li>
+        <li>De payer en toute sécurité via Mobile Money</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Inscription et compte</h2>
+      <p>Pour utiliser Bingo, vous devez :</p>
+      <ul>
+        <li>Avoir au moins 14 ans ou être accompagné d'un tuteur légal</li>
+        <li>Fournir un numéro de téléphone valide et actif au Burkina Faso</li>
+        <li>Créer un mot de passe sécurisé d'au moins 8 caractères</li>
+        <li>Fournir des informations exactes et à jour</li>
+      </ul>
+      <p>Vous êtes seul responsable de la confidentialité de vos identifiants de connexion. Toute activité effectuée depuis votre compte vous est imputable.</p>
+      <p>En tant que livreur partenaire, vous devez disposer d'un moyen de transport valide et être en possession de tous les documents légaux requis par la réglementation burkinabaise. Vous intervenez en tant que prestataire indépendant et non comme salarié de Bingo.</p>
+    </section>
+
+    <section>
+      <h2>3. Rémunération et transfert automatique des paiements</h2>
+      <p>Bingo ne détient, ne gère ni ne conserve à aucun moment les fonds destinés aux livreurs. Aucun solde n'est stocké dans l'application.</p>
+      <ul>
+        <li>Chaque livraison effectuée avec succès donne lieu à une rémunération de 1 000 FCFA</li>
+        <li>Le montant est transféré automatiquement et immédiatement, dès confirmation de la livraison, par notre partenaire de paiement agréé (YengaPay) vers le compte Mobile Money du livreur (Orange Money, Moov Money, Coris Money, Sank Money)</li>
+        <li>Un code de confirmation peut être demandé afin de sécuriser et d'authentifier chaque opération de transfert</li>
+        <li>Le traitement effectif du transfert dépend des délais propres à l'opérateur Mobile Money choisi, indépendant de Bingo</li>
+      </ul>
+      <p>Côté client : les prix affichés sont en Francs CFA (FCFA) et incluent toutes les taxes applicables. Le paiement s'effectue via Mobile Money, traité par des opérateurs agréés et indépendants de Bingo. Toute commande validée engage le client au paiement. En cas de non-livraison imputable à Bingo, un remboursement intégral est effectué.</p>
+    </section>
+
+    <section>
+      <h2>4. Responsabilités</h2>
+      <p>En tant que livreur, vous vous engagez à respecter les délais de livraison, traiter les colis avec soin, scanner le QR code vendeur avant chaque collecte, confirmer chaque livraison dans l'application, ne pas accepter plus de 2 livraisons simultanées et signaler tout incident immédiatement.</p>
+      <p>Bingo n'est pas responsable des accidents survenus pendant les livraisons, ni des incidents liés au traitement des transferts par les opérateurs Mobile Money. Les livreurs opèrent en tant que prestataires indépendants.</p>
+      <p>Bingo s'engage à transmettre fidèlement les commandes aux vendeurs, informer les clients en temps réel du statut de leurs livraisons et assurer la sécurité des données personnelles. Bingo ne peut être tenu responsable des retards dus à des circonstances indépendantes de sa volonté ou des délais propres aux opérateurs de paiement.</p>
+    </section>
+
+    <section>
+      <h2>5. Comportement interdit</h2>
+      <ul>
+        <li>Créer plusieurs comptes pour un même utilisateur</li>
+        <li>Utiliser l'application à des fins frauduleuses ou illégales</li>
+        <li>Publier des produits contrefaits, prohibés ou dangereux (vendeurs)</li>
+        <li>Harceler ou menacer d'autres utilisateurs ou le personnel de Bingo</li>
+        <li>Tenter de contourner les systèmes de sécurité de la plateforme</li>
+        <li>Revendre ou transférer son compte à un tiers</li>
+      </ul>
+      <p>Tout manquement entraîne la suspension immédiate du compte, sans préjudice de poursuites judiciaires.</p>
+    </section>
+
+    <section>
+      <h2>6. Propriété intellectuelle</h2>
+      <p>L'application Bingo, son logo, ses fonctionnalités et son contenu sont protégés par les droits de propriété intellectuelle et appartiennent à l'entreprise IntSys SARL. Toute reproduction, modification ou distribution sans autorisation écrite est interdite.</p>
+    </section>
+
+    <section>
+      <h2>7. Données personnelles</h2>
+      <p>Bingo collecte et traite vos données conformément à sa Politique de Confidentialité (voir onglet ci-dessus). En utilisant l'application, vous consentez à ce traitement. Vos données ne sont jamais vendues à des tiers.</p>
+    </section>
+
+    <section>
+      <h2>8. Modifications</h2>
+      <p>Bingo se réserve le droit de modifier les présentes conditions à tout moment. Vous serez notifié par l'application de tout changement substantiel. La poursuite de l'utilisation de l'application vaut acceptation des nouvelles conditions.</p>
+    </section>
+
+    <section>
+      <h2>9. Droit applicable</h2>
+      <p>Les présentes conditions sont régies par le droit burkinabais. Tout litige relève de la compétence exclusive des tribunaux de Ouagadougou, Burkina Faso.</p>
+    </section>
+
+    <section>
+      <h2>10. Contact</h2>
+      <div class="table">
+        <div class="row"><b>Email :</b> intsys517@gmail.com</div>
+        <div class="row"><b>Téléphone :</b> +226 71 77 31 29</div>
+        <div class="row"><b>Adresse :</b> Ouagadougou, Burkina Faso</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ POLITIQUE DE CONFIDENTIALITÉ ============ -->
+  <div id="privacy" class="doc privacy">
+    <div class="version">Dernière mise à jour : Juillet 2026</div>
+    <div class="intro">
+      Bingo s'engage à protéger votre vie privée. Cette politique explique quelles données nous collectons, comment nous les utilisons et vos droits sur ces données. Bingo est une plateforme technique de mise en relation et n'est ni une banque, ni un établissement de paiement, ni un prestataire de services financiers.
+    </div>
+
+    <section>
+      <h2>1. Données collectées</h2>
+      <div class="table">
+        <div class="row"><b>Identité :</b> nom d'utilisateur, numéro de téléphone, email (optionnel)</div>
+        <div class="row"><b>Localisation :</b> adresse de livraison saisie, position GPS (avec votre accord)</div>
+        <div class="row"><b>Commandes :</b> historique des commandes et statut des livraisons</div>
+        <div class="row"><b>Utilisation :</b> recherches effectuées (texte et photo), produits consultés</div>
+        <div class="row"><b>Appareil :</b> type d'appareil, système d'exploitation, identifiant push</div>
+      </div>
+      <p>Nous ne collectons jamais : numéros de carte bancaire, mots de passe en clair, données biométriques. Les identifiants de compte Mobile Money (numéro, PIN de l'opérateur) sont saisis directement sur l'interface sécurisée de l'opérateur concerné et ne transitent jamais par nos serveurs.</p>
+    </section>
+
+    <section>
+      <h2>2. Finalités du traitement</h2>
+      <div class="table">
+        <div class="row"><b>Service :</b> traiter vos commandes et coordonner les livraisons</div>
+        <div class="row"><b>Sécurité :</b> prévenir la fraude, authentifier les connexions</div>
+        <div class="row"><b>Amélioration :</b> analyser les habitudes de recherche pour améliorer l'IA de recommandation</div>
+        <div class="row"><b>Communication :</b> notifications de commandes, mises à jour de livraison</div>
+        <div class="row"><b>Légal :</b> respecter les obligations légales au Burkina Faso</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Base légale</h2>
+      <div class="table">
+        <div class="row"><b>Contrat :</b> nécessaire à l'exécution de vos commandes</div>
+        <div class="row"><b>Consentement :</b> notifications push, géolocalisation</div>
+        <div class="row"><b>Intérêt légitime :</b> amélioration du service, prévention de la fraude</div>
+        <div class="row"><b>Obligation légale :</b> conservation des données de transaction</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Partage des données</h2>
+      <div class="table">
+        <div class="row"><b>Livreurs :</b> nom, adresse et téléphone pour la livraison uniquement</div>
+        <div class="row"><b>Vendeurs :</b> détails de la commande pour sa préparation</div>
+        <div class="row"><b>YengaPay :</b> partenaire de paiement agréé et indépendant, seul à traiter et exécuter les transferts Mobile Money ; Bingo ne reçoit ni ne conserve les fonds</div>
+        <div class="row"><b>MongoDB Atlas :</b> hébergement des données (serveurs UE)</div>
+      </div>
+      <p>Nous ne vendons jamais vos données à des tiers à des fins commerciales ou publicitaires.</p>
+    </section>
+
+    <section>
+      <h2>5. Données de recherche et IA</h2>
+      <p>Bingo enregistre vos recherches (texte et photo) pour améliorer ses algorithmes de recommandation. Ces données sont stockées de façon sécurisée, anonymisées dès que possible pour les analyses agrégées, conservées 3 ans maximum à compter de votre dernière activité, et utilisées uniquement pour améliorer l'expérience Bingo.</p>
+      <p>Vous pouvez demander la suppression de votre historique de recherche à tout moment en contactant notre support.</p>
+    </section>
+
+    <section>
+      <h2>6. Paiements et transferts Mobile Money</h2>
+      <p>Bingo ne détient, ne gère ni ne conserve à aucun moment les fonds liés aux commandes ou aux rémunérations des livreurs. L'exécution des paiements et des transferts Mobile Money (Orange Money, Moov Money, Coris Money, Sank Money) est intégralement prise en charge par notre partenaire de paiement agréé, YengaPay, qui agit en tant qu'opérateur indépendant conformément à sa propre réglementation.</p>
+      <p>Bingo ne conserve que les informations nécessaires au suivi de la commande (montant dû, statut du transfert), et non les données sensibles de paiement elles-mêmes.</p>
+    </section>
+
+    <section>
+      <h2>7. Sécurité</h2>
+      <div class="table">
+        <div class="row"><b>Chiffrement :</b> HTTPS/TLS pour toutes les communications</div>
+        <div class="row"><b>Hachage :</b> mots de passe stockés avec bcrypt</div>
+        <div class="row"><b>Accès limité :</b> seuls les employés autorisés accèdent aux données</div>
+        <div class="row"><b>Journalisation :</b> tous les accès aux données sensibles sont tracés</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>8. Conservation</h2>
+      <div class="table">
+        <div class="row"><b>Compte actif :</b> pendant toute la durée de votre inscription</div>
+        <div class="row"><b>Après clôture :</b> 30 jours (données opérationnelles)</div>
+        <div class="row"><b>Transactions :</b> 5 ans (obligation légale fiscale)</div>
+        <div class="row"><b>Journaux :</b> 90 jours maximum</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>9. Vos droits</h2>
+      <p>Conformément à la réglementation applicable, vous disposez des droits suivants :</p>
+      <div class="table">
+        <div class="row"><b>Accès :</b> obtenir une copie de vos données personnelles</div>
+        <div class="row"><b>Rectification :</b> corriger des données inexactes</div>
+        <div class="row"><b>Suppression :</b> demander l'effacement de vos données</div>
+        <div class="row"><b>Opposition :</b> vous opposer à certains traitements</div>
+        <div class="row"><b>Portabilité :</b> recevoir vos données dans un format lisible</div>
+      </div>
+      <p>Pour exercer ces droits, contactez-nous à : <a href="mailto:intsys517@gmail.com">intsys517@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>10. Cookies et technologies similaires</h2>
+      <p>L'application utilise des tokens JWT stockés localement sur votre appareil pour maintenir votre session. Ces tokens sont sécurisés et ne contiennent pas d'informations sensibles. Aucun cookie publicitaire n'est utilisé.</p>
+    </section>
+
+    <section>
+      <h2>11. Contact DPO</h2>
+      <div class="table">
+        <div class="row"><b>Email :</b> intsys517@gmail.com</div>
+        <div class="row"><b>Téléphone :</b> +226 71 77 31 29</div>
+        <div class="row"><b>Adresse :</b> Ouagadougou, Burkina Faso</div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    © 2026 Bingo — IntSys SARL — Tous droits réservés<br>
+    Ouagadougou, Burkina Faso
+  </footer>
+
+</main>
+
+<script>
+  function showDoc(id) {
+    document.querySelectorAll('.doc').forEach(d => d.classList.remove('active'));
+    document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.getElementById('btn-' + id).classList.add('active');
+    window.scrollTo(0, 0);
+  }
+</script>
+
+</body>
+</html>
